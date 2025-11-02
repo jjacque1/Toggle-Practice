@@ -14,13 +14,6 @@
   flex-wrap: wrap;
 }
 
-.box1 {
-  width: 100px;
-  height: 100px;
-  background-color: lightgray;
-  margin-top: 10px;
-  transition: background-color 0.3s;
-}
 
 .active {
     background-color: steelblue;
